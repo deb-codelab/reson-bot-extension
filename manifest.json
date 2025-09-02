@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Reson Bot",
+  "version": "1.0",
+  "permissions": ["identity", "storage", "alarms"],
+  "oauth2": {
+    "client_id": "YOUR_GOOGLE_OAUTH_CLIENT_ID.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/calendar.events"
+    ]
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+    }
+  }
+}
